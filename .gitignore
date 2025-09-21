@@ -16,3 +16,4 @@ loan_env/
 Thumbs.db
 reports/" > .gitignore
 echo ".env" >> .gitignore
+.env
