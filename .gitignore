@@ -1,4 +1,17 @@
+echo "__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
 loan_env/
-__pycache__/
-*.dylib
+*.egg-info/
 *.so
+*.dylib
+*.dll
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+reports/" > .gitignore
